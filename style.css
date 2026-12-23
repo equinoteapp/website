@@ -158,6 +158,8 @@ h2.title { font-family: var(--serif); font-size: clamp(28px, 4vw, 38px); line-he
 
 .cta { text-align: center; }
 .cta .btn { width: auto; padding: 0 28px; text-decoration: none; }
+.signup a.btn { text-decoration: none; }
+.signup a.btn + .sub { margin: 12px 0 0; font-size: 14px; }
 
 /* Fuss ---------------------------------------------------------------- */
 
