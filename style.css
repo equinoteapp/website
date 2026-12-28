@@ -175,6 +175,7 @@ footer a { color: var(--text-secondary); }
 .doc .stand { color: var(--text-secondary); margin: 0 0 32px; }
 .doc h2 { font-family: var(--serif); font-size: 28px; margin: 48px 0 8px; font-weight: 600; padding-top: 8px; border-top: 1px solid var(--border); }
 .doc h3 { font-size: 19px; margin: 28px 0 8px; }
+.doc h4 { font-size: 16px; margin: 20px 0 6px; }
 .doc p, .doc li { color: var(--text-body); }
 .doc ul { padding-left: 22px; }
 .doc li + li { margin-top: 6px; }
