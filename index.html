@@ -6,16 +6,15 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src https://hbfprhnbtajlptdlkefo.supabase.co; base-uri 'none'; form-action 'none'; object-src 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Equinote – Dein Reittagebuch, das mitdenkt</title>
-<meta name="description" content="Equinote ist die iPhone-App für Reiterinnen und Reiter: Training, Reitstunden, Gesundheit und Kosten an einem Ort, mit einem Wochenrückblick, der mitdenkt. Trag dich auf die Warteliste ein.">
+<meta name="description" content="Equinote ist die iPhone-App für Reiterinnen und Reiter: Training, Reitstunden, Gesundheit und Kosten an einem Ort, mit einem Wochenrückblick, der mitdenkt. Jetzt im App Store, 14 Tage gratis testen.">
 <meta property="og:title" content="Equinote – Dein Reittagebuch, das mitdenkt">
-<meta property="og:description" content="Training, Reitstunden, Gesundheit und Kosten an einem Ort. Bald im App Store.">
+<meta property="og:description" content="Training, Reitstunden, Gesundheit und Kosten an einem Ort. Jetzt im App Store.">
 <meta property="og:url" content="https://equinote.app/">
 <meta property="og:locale" content="de_CH">
 <meta name="theme-color" content="#4E3629">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="canonical" href="https://equinote.app/">
 <link rel="stylesheet" href="style.css">
-<script src="app.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#inhalt">Zum Inhalt</a>
@@ -29,7 +28,8 @@
     <div class="links">
       <a class="opt" href="#funktionen">Funktionen</a>
       <a class="opt" href="#datenschutz">Deine Daten</a>
-      <a href="#warteliste">Warteliste</a>
+      <a class="opt" href="#einblick">So sieht es aus</a>
+      <a href="#laden">Herunterladen</a>
     </div>
   </nav>
 </header>
@@ -38,36 +38,37 @@
   <section class="hero">
     <div class="wrap">
       <div>
-        <span class="pill">Bald im App Store · für iPhone</span>
+        <span class="pill">Neu im App Store · für iPhone</span>
         <h1>Dein Reittagebuch, das mitdenkt.</h1>
         <p class="lead">Training, Reitstunden, Gesundheit und Kosten an einem Ort. Jede Woche ein Rückblick, der dir zeigt, was dich und dein Pferd weiterbringt.</p>
       </div>
 
-      <div class="signup" id="warteliste">
-        <form id="signup-form" novalidate>
-          <h2>Sei von Anfang an dabei</h2>
-          <p class="sub">Trag dich ein. Wir schreiben dir, sobald Equinote im App Store ist.</p>
-          <label class="field" for="email">Deine E-Mail-Adresse</label>
-          <input id="email" name="email" type="email" autocomplete="email" inputmode="email" required maxlength="254" placeholder="name@beispiel.ch">
-          <div class="hp" aria-hidden="true">
-            <label for="website">Bitte leer lassen</label>
-            <input id="website" name="website" type="text" tabindex="-1" autocomplete="off">
-          </div>
-          <label class="check">
-            <input id="consent" name="consent" type="checkbox" required>
-            <span>Equinote darf mir zum Start eine E-Mail schicken. Ich kann mich jederzeit abmelden. Mehr dazu in der <a href="datenschutz.html#warteliste">Datenschutzerklärung</a>.</span>
-          </label>
-          <button class="btn" type="submit">Auf die Warteliste</button>
-          <p class="status" id="status" role="status" aria-live="polite"></p>
-        </form>
-        <div class="done" id="done" hidden tabindex="-1">
-          <div class="ok" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div>
-          <h2>Fast geschafft!</h2>
-          <p class="sub">Bitte bestätige deine E-Mail-Adresse über den Link, den wir dir geschickt haben.</p>
-          <p class="sub">Keine Mail bekommen? Schau im Spam-Ordner nach. Sie kommt von hallo@equinote.app.</p>
+      <div class="signup get" id="laden">
+        <h2>Jetzt für dein iPhone</h2>
+        <p class="sub">Teste Equinote 14 Tage gratis, mit allen Funktionen. Danach läuft es als Abo weiter, kündbar jederzeit in den Apple-Einstellungen.</p>
+        <!-- Am Launch-Tag durch das offizielle Badge «Laden im App Store» von Apple ersetzen (lokal gespeichert, SVG). -->
+        <a class="store" href="https://apps.apple.com/app/id6829398826" rel="noopener">Laden im App Store</a>
+        <div class="qr">
+          <svg viewBox="0 0 29 29" role="img" aria-label="QR-Code zum App Store" shape-rendering="crispEdges"><path fill="#2B2622" d="M0,0h1v1h-1zM1,0h1v1h-1zM2,0h1v1h-1zM3,0h1v1h-1zM4,0h1v1h-1zM5,0h1v1h-1zM6,0h1v1h-1zM13,0h1v1h-1zM14,0h1v1h-1zM17,0h1v1h-1zM18,0h1v1h-1zM19,0h1v1h-1zM22,0h1v1h-1zM23,0h1v1h-1zM24,0h1v1h-1zM25,0h1v1h-1zM26,0h1v1h-1zM27,0h1v1h-1zM28,0h1v1h-1zM0,1h1v1h-1zM6,1h1v1h-1zM9,1h1v1h-1zM10,1h1v1h-1zM12,1h1v1h-1zM15,1h1v1h-1zM17,1h1v1h-1zM20,1h1v1h-1zM22,1h1v1h-1zM28,1h1v1h-1zM0,2h1v1h-1zM2,2h1v1h-1zM3,2h1v1h-1zM4,2h1v1h-1zM6,2h1v1h-1zM8,2h1v1h-1zM9,2h1v1h-1zM10,2h1v1h-1zM11,2h1v1h-1zM12,2h1v1h-1zM15,2h1v1h-1zM20,2h1v1h-1zM22,2h1v1h-1zM24,2h1v1h-1zM25,2h1v1h-1zM26,2h1v1h-1zM28,2h1v1h-1zM0,3h1v1h-1zM2,3h1v1h-1zM3,3h1v1h-1zM4,3h1v1h-1zM6,3h1v1h-1zM8,3h1v1h-1zM11,3h1v1h-1zM13,3h1v1h-1zM16,3h1v1h-1zM17,3h1v1h-1zM19,3h1v1h-1zM22,3h1v1h-1zM24,3h1v1h-1zM25,3h1v1h-1zM26,3h1v1h-1zM28,3h1v1h-1zM0,4h1v1h-1zM2,4h1v1h-1zM3,4h1v1h-1zM4,4h1v1h-1zM6,4h1v1h-1zM8,4h1v1h-1zM9,4h1v1h-1zM14,4h1v1h-1zM18,4h1v1h-1zM19,4h1v1h-1zM20,4h1v1h-1zM22,4h1v1h-1zM24,4h1v1h-1zM25,4h1v1h-1zM26,4h1v1h-1zM28,4h1v1h-1zM0,5h1v1h-1zM6,5h1v1h-1zM8,5h1v1h-1zM9,5h1v1h-1zM13,5h1v1h-1zM15,5h1v1h-1zM16,5h1v1h-1zM18,5h1v1h-1zM20,5h1v1h-1zM22,5h1v1h-1zM28,5h1v1h-1zM0,6h1v1h-1zM1,6h1v1h-1zM2,6h1v1h-1zM3,6h1v1h-1zM4,6h1v1h-1zM5,6h1v1h-1zM6,6h1v1h-1zM8,6h1v1h-1zM10,6h1v1h-1zM12,6h1v1h-1zM14,6h1v1h-1zM16,6h1v1h-1zM18,6h1v1h-1zM20,6h1v1h-1zM22,6h1v1h-1zM23,6h1v1h-1zM24,6h1v1h-1zM25,6h1v1h-1zM26,6h1v1h-1zM27,6h1v1h-1zM28,6h1v1h-1zM8,7h1v1h-1zM10,7h1v1h-1zM12,7h1v1h-1zM15,7h1v1h-1zM19,7h1v1h-1zM20,7h1v1h-1zM0,8h1v1h-1zM2,8h1v1h-1zM3,8h1v1h-1zM4,8h1v1h-1zM5,8h1v1h-1zM6,8h1v1h-1zM11,8h1v1h-1zM13,8h1v1h-1zM16,8h1v1h-1zM17,8h1v1h-1zM19,8h1v1h-1zM22,8h1v1h-1zM23,8h1v1h-1zM24,8h1v1h-1zM25,8h1v1h-1zM26,8h1v1h-1zM1,9h1v1h-1zM3,9h1v1h-1zM4,9h1v1h-1zM7,9h1v1h-1zM8,9h1v1h-1zM10,9h1v1h-1zM11,9h1v1h-1zM12,9h1v1h-1zM14,9h1v1h-1zM19,9h1v1h-1zM20,9h1v1h-1zM21,9h1v1h-1zM22,9h1v1h-1zM24,9h1v1h-1zM28,9h1v1h-1zM0,10h1v1h-1zM4,10h1v1h-1zM5,10h1v1h-1zM6,10h1v1h-1zM7,10h1v1h-1zM13,10h1v1h-1zM14,10h1v1h-1zM15,10h1v1h-1zM16,10h1v1h-1zM18,10h1v1h-1zM20,10h1v1h-1zM22,10h1v1h-1zM23,10h1v1h-1zM0,11h1v1h-1zM1,11h1v1h-1zM3,11h1v1h-1zM7,11h1v1h-1zM9,11h1v1h-1zM10,11h1v1h-1zM18,11h1v1h-1zM19,11h1v1h-1zM21,11h1v1h-1zM22,11h1v1h-1zM24,11h1v1h-1zM25,11h1v1h-1zM27,11h1v1h-1zM1,12h1v1h-1zM2,12h1v1h-1zM4,12h1v1h-1zM5,12h1v1h-1zM6,12h1v1h-1zM7,12h1v1h-1zM9,12h1v1h-1zM12,12h1v1h-1zM15,12h1v1h-1zM16,12h1v1h-1zM17,12h1v1h-1zM23,12h1v1h-1zM25,12h1v1h-1zM26,12h1v1h-1zM0,13h1v1h-1zM3,13h1v1h-1zM4,13h1v1h-1zM7,13h1v1h-1zM8,13h1v1h-1zM11,13h1v1h-1zM12,13h1v1h-1zM13,13h1v1h-1zM19,13h1v1h-1zM20,13h1v1h-1zM21,13h1v1h-1zM22,13h1v1h-1zM23,13h1v1h-1zM24,13h1v1h-1zM28,13h1v1h-1zM1,14h1v1h-1zM2,14h1v1h-1zM6,14h1v1h-1zM7,14h1v1h-1zM8,14h1v1h-1zM11,14h1v1h-1zM13,14h1v1h-1zM14,14h1v1h-1zM15,14h1v1h-1zM16,14h1v1h-1zM18,14h1v1h-1zM21,14h1v1h-1zM24,14h1v1h-1zM25,14h1v1h-1zM26,14h1v1h-1zM0,15h1v1h-1zM4,15h1v1h-1zM5,15h1v1h-1zM7,15h1v1h-1zM12,15h1v1h-1zM13,15h1v1h-1zM15,15h1v1h-1zM18,15h1v1h-1zM19,15h1v1h-1zM20,15h1v1h-1zM24,15h1v1h-1zM27,15h1v1h-1zM1,16h1v1h-1zM2,16h1v1h-1zM3,16h1v1h-1zM6,16h1v1h-1zM11,16h1v1h-1zM12,16h1v1h-1zM14,16h1v1h-1zM16,16h1v1h-1zM17,16h1v1h-1zM18,16h1v1h-1zM19,16h1v1h-1zM23,16h1v1h-1zM25,16h1v1h-1zM26,16h1v1h-1zM0,17h1v1h-1zM7,17h1v1h-1zM9,17h1v1h-1zM12,17h1v1h-1zM17,17h1v1h-1zM18,17h1v1h-1zM19,17h1v1h-1zM22,17h1v1h-1zM23,17h1v1h-1zM24,17h1v1h-1zM26,17h1v1h-1zM28,17h1v1h-1zM0,18h1v1h-1zM2,18h1v1h-1zM4,18h1v1h-1zM5,18h1v1h-1zM6,18h1v1h-1zM8,18h1v1h-1zM9,18h1v1h-1zM12,18h1v1h-1zM15,18h1v1h-1zM17,18h1v1h-1zM20,18h1v1h-1zM21,18h1v1h-1zM24,18h1v1h-1zM26,18h1v1h-1zM0,19h1v1h-1zM2,19h1v1h-1zM3,19h1v1h-1zM4,19h1v1h-1zM8,19h1v1h-1zM9,19h1v1h-1zM10,19h1v1h-1zM11,19h1v1h-1zM12,19h1v1h-1zM14,19h1v1h-1zM20,19h1v1h-1zM21,19h1v1h-1zM24,19h1v1h-1zM27,19h1v1h-1zM0,20h1v1h-1zM3,20h1v1h-1zM4,20h1v1h-1zM5,20h1v1h-1zM6,20h1v1h-1zM11,20h1v1h-1zM15,20h1v1h-1zM16,20h1v1h-1zM17,20h1v1h-1zM20,20h1v1h-1zM21,20h1v1h-1zM22,20h1v1h-1zM23,20h1v1h-1zM24,20h1v1h-1zM26,20h1v1h-1zM27,20h1v1h-1zM28,20h1v1h-1zM8,21h1v1h-1zM9,21h1v1h-1zM10,21h1v1h-1zM13,21h1v1h-1zM14,21h1v1h-1zM17,21h1v1h-1zM18,21h1v1h-1zM20,21h1v1h-1zM24,21h1v1h-1zM25,21h1v1h-1zM26,21h1v1h-1zM27,21h1v1h-1zM28,21h1v1h-1zM0,22h1v1h-1zM1,22h1v1h-1zM2,22h1v1h-1zM3,22h1v1h-1zM4,22h1v1h-1zM5,22h1v1h-1zM6,22h1v1h-1zM11,22h1v1h-1zM13,22h1v1h-1zM14,22h1v1h-1zM15,22h1v1h-1zM18,22h1v1h-1zM19,22h1v1h-1zM20,22h1v1h-1zM22,22h1v1h-1zM24,22h1v1h-1zM25,22h1v1h-1zM26,22h1v1h-1zM0,23h1v1h-1zM6,23h1v1h-1zM8,23h1v1h-1zM10,23h1v1h-1zM13,23h1v1h-1zM15,23h1v1h-1zM19,23h1v1h-1zM20,23h1v1h-1zM24,23h1v1h-1zM28,23h1v1h-1zM0,24h1v1h-1zM2,24h1v1h-1zM3,24h1v1h-1zM4,24h1v1h-1zM6,24h1v1h-1zM8,24h1v1h-1zM10,24h1v1h-1zM12,24h1v1h-1zM14,24h1v1h-1zM16,24h1v1h-1zM17,24h1v1h-1zM20,24h1v1h-1zM21,24h1v1h-1zM22,24h1v1h-1zM23,24h1v1h-1zM24,24h1v1h-1zM26,24h1v1h-1zM0,25h1v1h-1zM2,25h1v1h-1zM3,25h1v1h-1zM4,25h1v1h-1zM6,25h1v1h-1zM8,25h1v1h-1zM9,25h1v1h-1zM10,25h1v1h-1zM11,25h1v1h-1zM12,25h1v1h-1zM13,25h1v1h-1zM18,25h1v1h-1zM23,25h1v1h-1zM25,25h1v1h-1zM26,25h1v1h-1zM27,25h1v1h-1zM28,25h1v1h-1zM0,26h1v1h-1zM2,26h1v1h-1zM3,26h1v1h-1zM4,26h1v1h-1zM6,26h1v1h-1zM8,26h1v1h-1zM12,26h1v1h-1zM14,26h1v1h-1zM15,26h1v1h-1zM19,26h1v1h-1zM20,26h1v1h-1zM22,26h1v1h-1zM23,26h1v1h-1zM24,26h1v1h-1zM25,26h1v1h-1zM26,26h1v1h-1zM27,26h1v1h-1zM0,27h1v1h-1zM6,27h1v1h-1zM10,27h1v1h-1zM11,27h1v1h-1zM12,27h1v1h-1zM16,27h1v1h-1zM18,27h1v1h-1zM20,27h1v1h-1zM21,27h1v1h-1zM23,27h1v1h-1zM24,27h1v1h-1zM25,27h1v1h-1zM27,27h1v1h-1zM0,28h1v1h-1zM1,28h1v1h-1zM2,28h1v1h-1zM3,28h1v1h-1zM4,28h1v1h-1zM5,28h1v1h-1zM6,28h1v1h-1zM8,28h1v1h-1zM10,28h1v1h-1zM11,28h1v1h-1zM15,28h1v1h-1zM16,28h1v1h-1zM17,28h1v1h-1zM18,28h1v1h-1zM19,28h1v1h-1zM21,28h1v1h-1zM24,28h1v1h-1zM26,28h1v1h-1z"/></svg>
+          <p>Auf dem Computer? Scanne den Code mit der Kamera deines iPhones.</p>
         </div>
       </div>
     </div>
+  </section>
+
+  <section class="block shots-block" id="einblick">
+    <div class="wrap">
+      <p class="eyebrow">Einblick</p>
+      <h2 class="title">So sieht Equinote aus.</h2>
+    </div>
+    <div class="shots" tabindex="0" aria-label="Bildschirme der App, seitlich wischen">
+      <figure><img src="bilder/app/heute.jpg" width="560" height="1139" loading="lazy" alt="Startseite «Heute» mit Wochenübersicht, Stundenkarte und nächsten Terminen"><figcaption>Deine Woche auf einen Blick</figcaption></figure>
+      <figure><img src="bilder/app/erfassen.jpg" width="560" height="1139" loading="lazy" alt="Eintrag erfassen mit Sprachnotiz und «KI füllt aus»"><figcaption>Training in Sekunden festhalten</figcaption></figure>
+      <figure><img src="bilder/app/pferd.jpg" width="560" height="1139" loading="lazy" alt="Steckbrief eines Pferdes mit Foto und Besonderheiten"><figcaption>Alles über dein Pferd an einem Ort</figcaption></figure>
+      <figure><img src="bilder/app/erinnerungen.jpg" width="560" height="1139" loading="lazy" alt="Erinnerungen für Entwurmung, Impfung, Hufschmied und Zahnarzt, darunter der Fütterungsplan"><figcaption>Hufschmied, Impfung und Futter im Blick</figcaption></figure>
+      <figure><img src="bilder/app/budget.jpg" width="560" height="1139" loading="lazy" alt="Budget mit Monatsübersicht und Kosten nach Kategorien"><figcaption>Alle Kosten im Griff</figcaption></figure>
+    </div>
+    <p class="wrap small shots-note">Beispieldaten.<span class="swipe"> Seitlich wischen für mehr.</span></p>
   </section>
 
   <section class="block" id="funktionen">
@@ -161,8 +162,9 @@
       <p class="eyebrow">Wer dahintersteckt</p>
       <div class="story">
         <p>Equinote entsteht in der Schweiz. Ich bin Julia und lerne als Erwachsene reiten, gemeinsam mit meinem jungen Pferd Diamond.</p>
-        <p>Ich habe eine App gesucht, die Reitstunden, mein Pferd und die Kosten zusammenbringt, schlank und auf Deutsch. Gefunden habe ich sie nicht. Darum baue ich Equinote.</p>
-        <p>Auf Instagram nehme ich dich mit: <a href="https://www.instagram.com/equinoteapp/" rel="noopener">@equinoteapp</a></p>
+        <p>Ich habe eine App gesucht, die Reitstunden, mein Pferd und die Kosten zusammenbringt, schlank und auf Deutsch. Gefunden habe ich sie nicht. Darum habe ich Equinote gebaut.</p>
+        <p>Auf Instagram nehme ich dich mit, mit Diamond, Reitstunden und Wissen rund ums Pferd.</p>
+        <a class="btn ig" href="https://www.instagram.com/equinoteapp/" rel="noopener"><img src="bilder/instagram-glyph-weiss.svg" width="20" height="20" alt="">Folge @equinoteapp auf Instagram</a>
       </div>
     </div>
   </section>
@@ -170,18 +172,18 @@
   <section class="block cta">
     <div class="wrap">
       <h2 class="title center">Bereit für dein Reittagebuch?</h2>
-      <a class="btn" href="#warteliste">Auf die Warteliste</a>
+      <a class="btn" href="https://apps.apple.com/app/id6829398826" rel="noopener">Jetzt 14 Tage gratis testen</a>
     </div>
   </section>
 </main>
 
 <footer>
   <div class="wrap">
-    <span>© 2026 Equinote · Julia Ebner, Schweiz</span>
+    <span>© 2027 Equinote · Julia Ebner, Schweiz</span>
     <nav aria-label="Fusszeile">
       <a href="mailto:hallo@equinote.app">hallo@equinote.app</a>
       <a href="datenschutz.html">Datenschutz</a>
-      <a href="https://www.instagram.com/equinoteapp/" rel="noopener">Instagram</a>
+      <a class="ig-link" href="https://www.instagram.com/equinoteapp/" rel="noopener"><img src="bilder/instagram-glyph-schwarz.svg" width="14" height="14" alt="">Instagram</a>
     </nav>
   </div>
 </footer>
