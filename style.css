@@ -221,3 +221,9 @@ footer a { color: var(--text-secondary); }
 .planer .cover { width: 100%; max-width: 380px; height: auto; justify-self: center; border-radius: 6px; box-shadow: 0 18px 40px rgba(20, 12, 8, 0.35); transform: rotate(2deg); }
 .planer-inhalt ol li { margin-bottom: 8px; }
 @media (max-width: 860px) { .planer .cover { max-width: 86%; } }
+
+/* Hinweis auf den Jahresplaner (Startseite) */
+.planer-teaser .teaser-btn { width: auto; padding: 0 28px; text-decoration: none; }
+.planer-teaser .teaser-cover { justify-self: center; display: block; width: 100%; max-width: 300px; }
+.planer-teaser .teaser-cover img { width: 100%; height: auto; border-radius: 6px; box-shadow: 0 14px 32px rgba(20, 12, 8, 0.25); transform: rotate(2deg); }
+@media (max-width: 860px) { .planer-teaser .teaser-cover { max-width: 70%; } }
